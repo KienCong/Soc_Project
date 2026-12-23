@@ -1,0 +1,25 @@
+; Scatter file - 16 KB block RAM at 0x00000000 (AHB2BRAM.v, MEMWIDTH = 14)
+;
+;   0x0000 - 0x2FFF   12 KB   vector table, code, constants, initial values
+;   0x3000 - 0x3BFF    3 KB   variables (RW + ZI)
+;   0x3C00 - 0x3FFF    1 KB   stack
+
+LR_BRAM 0x00000000 0x00003000
+{
+  ER_CODE 0x00000000 0x00003000
+  {
+    *.o (RESET, +First)
+    *(InRoot$$Sections)
+    .ANY (+RO)
+  }
+
+  RW_DATA 0x00003000 0x00000C00
+  {
+    .ANY (+RW +ZI)
+  }
+
+  RW_STACK 0x00003C00 UNINIT 0x00000400
+  {
+    *.o (STACK)
+  }
+}
