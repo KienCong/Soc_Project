@@ -1,0 +1,12 @@
+# Bỏ qua tất cả ở thư mục gốc, trừ các mục bên dưới
+/*
+!/.gitignore
+!/lab_files/
+!/Update_Bitstream/
+!/project_final_exam.xpr
+
+# Codex (đặt cuối để luôn bị bỏ qua)
+**/.codex/
+**/.codex
+**/AGENTS.md
+**/AGENTS.override.md
