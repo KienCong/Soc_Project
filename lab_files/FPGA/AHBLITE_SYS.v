@@ -44,6 +44,13 @@ module AHBLITE_SYS(
     
     input  wire    [7:0] sw, 
     
+        // Push buttons
+    input  wire          btnL,              // floor 1
+    input  wire          btnU,              // floor 2
+    input  wire          btnR,              // floor 3
+    input  wire          btnD,              // floor 4
+    input  wire          btnC,              // open door
+    
     // TO BOARD OLED (UG-2832HSWEG04)
     output wire          OLED_SCLK,
     output wire          OLED_SDIN,
@@ -359,10 +366,11 @@ AHBGPIO uAHBGPIO(
     .HTRANS(htranss),
     .HSEL(hsel_gpio),
     .HREADY(hreadys),
-    .GPIOIN({11'b00000000000, sw[4:0]}),
+     // [12]=btnC, [11:8]=btnD,R,U,L, [7:0]=sw
+    .GPIOIN({3'b000, btnC, btnD, btnR, btnU, btnL, sw[7:0]}),
     .HREADYOUT(hready_gpio),
     .HRDATA(hrdata_gpio),
-    .GPIOOUT(LED[3:0])
+    .GPIOOUT(LED[7:0])
 );  
 
     // AHBLite OLED (128x32 SSD1306). fclk = CLK/2 = 50MHz
