@@ -2,8 +2,8 @@
 # updatemem v2018.3 (64-bit)
 # SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
 # IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
-# Start of session at: Mon Dec 21 15:14:26 2026
-# Process ID: 14516
+# Start of session at: Mon Dec 28 01:03:26 2026
+# Process ID: 10396
 # Current directory: E:/Nam_4/SoC/Project_Final_Exam/Update_Bitstream
 # Command line: updatemem.exe -mode batch -source C:/Xilinx/Vivado/2018.3/scripts/updatemem/main.tcl -notrace -tclargs -meminfo bram.mmi -data code.mem -proc my_bram -bit E:/Nam_4/SoC/Project_Final_Exam/project_final_exam.runs/impl_1/AHBLITE_SYS.bit -out reflash.bit -force -debug
 # Log file: E:/Nam_4/SoC/Project_Final_Exam/Update_Bitstream/updatemem.log
@@ -18,5 +18,5 @@ Creating bitstream...
 Writing bitstream reflash.bit...
 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 update_mem completed successfully
-update_mem: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 518.590 ; gain = 433.781
-INFO: [Common 17-206] Exiting updatemem at Mon Dec 21 15:14:34 2026...
+update_mem: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 518.871 ; gain = 451.516
+INFO: [Common 17-206] Exiting updatemem at Mon Dec 28 01:03:40 2026...

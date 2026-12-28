@@ -1,7 +1,23 @@
 --cpu Cortex-M0
 ".\objects\cm0dsasm.o"
 ".\objects\main.o"
---strict --scatter ".\Objects\code.sct"
+".\objects\interrupts.o"
+".\objects\cpu_ops.o"
+".\objects\timer.o"
+".\objects\gpio.o"
+".\objects\uart.o"
+".\objects\oled.o"
+".\objects\inputs.o"
+".\objects\leds.o"
+".\objects\app.o"
+".\objects\elevator.o"
+".\objects\scheduler.o"
+".\objects\console.o"
+".\objects\commands.o"
+".\objects\report.o"
+".\objects\display.o"
+".\objects\font.o"
+--library_type=microlib --strict --scatter ".\soc.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
 --list ".\Listings\code.map" -o .\Objects\code.axf
